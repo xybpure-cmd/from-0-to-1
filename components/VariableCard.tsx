@@ -1,0 +1,1 @@
+export default function VariableCard({ title, items }: { title: string; items: string[] }) {return <div className='bg-white border rounded-xl p-3'><h4 className='font-semibold text-sm text-primary'>{title}</h4><div className='text-sm mt-2'>{items.length?items.join('；'):'尚未形成'}</div></div>;}
