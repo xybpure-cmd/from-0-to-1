@@ -1,0 +1,2 @@
+const examples = ['观察到学校里坐前排的学生成绩似乎更好，想研究这是不是因为学习动机更强。','我发现晚上小区灯光越亮，昆虫似乎越多，想知道光照是否会影响昆虫聚集。','我觉得长期使用 AI 写作工具可能会影响学生自己的写作能力，想设计一个研究。'];
+export default function StarterExamples({ onPick }: { onPick: (v: string) => void }) {return <div className="flex flex-wrap gap-2">{examples.map((e)=><button key={e} onClick={()=>onPick(e)} className="text-xs bg-white border rounded-full px-3 py-1 hover:bg-slate-50">{e}</button>)}</div>;}
