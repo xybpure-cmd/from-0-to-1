@@ -1,1 +1,1 @@
-export default function MethodHintBox({ hint }: { hint?: string }) { return <div className="bg-cyan-50 border border-cyan-200 rounded-lg p-2 text-xs text-cyan-900">方法提示：{hint || '请继续围绕变量、证据与验证方式推进。'}</div>; }
+export default function MethodHintBox({ hint }: { hint?: string }) { return <div className="bg-gradient-to-r from-cyan-50 to-indigo-50 border border-cyan-100 rounded-xl p-2.5 text-xs text-cyan-900">方法提示：{hint || '请继续围绕变量、证据与验证方式推进。'}</div>; }
